@@ -1,11 +1,71 @@
 site_name: Online Living Brain
+site_description: Notes, projects, and living documentation
+site_author: Shawn L Trapp
+# You can keep this casing, but all-lowercase is conventional and avoids edge cases.
+site_url: https://shawn-l-trapp.github.io/online-living-brain/
+
+repo_url: https://github.com/Shawn-L-Trapp/Online-Living-Brain
+repo_name: Shawn-L-Trapp/Online-Living-Brain
+edit_uri: edit/main/docs/
 
 nav:
   - Home: index.md
-  - Curiosity Log: AI_Curiosity.md
-  - Master Log: AI_Master.md
-  - Meta Log: AI_Meta.md
-  - Project Log: AI_Project_RefinementScene(MZ).md
+  - Master File:
+      - Principles: master/principles.md
+      - Changelog: master/changelog.md
+  - Projects:
+      - Overview: projects/index.md
+      - Roadmap: projects/roadmap.md
+  - Notes:
+      - Index: notes/index.md
 
 theme:
-  name: readthedocs
+  name: material
+  language: en
+  features:
+    - navigation.expand
+    - navigation.instant
+    - navigation.tabs
+    - navigation.tracking
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search
+  - tags
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - footnotes
+  - attr_list
+  - def_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.critic
+  - pymdownx.snippets
+  - pymdownx.tabbed
+  - pymdownx.tilde
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Shawn-L-Trapp
+
+# Optional if you add custom styles or scripts later
+extra_css:
+  - css/extra.css
+extra_javascript:
+  - js/extra.js
